@@ -29,6 +29,7 @@ Bash
 
 curl -fsSL https://raw.githubusercontent.com/hujianq1/vncbrowser/refs/heads/main/vncbrowser-install-pub.sh -o /tmp/vb.sh
 sudo bash /tmp/vb.sh
+
 ⚠ 别用 curl | sudo bash 直通——脚本是交互向导，需要真终端接收输入。
 
 向导会做什么
