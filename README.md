@@ -109,6 +109,10 @@ sudo rm -f /etc/systemd/system/{vncbrowser,novnc-web}.service /usr/local/bin/vnc
 - google-chrome（没装会跳过浏览器自启，只装桌面）
 - 内存建议 ≥2GB 空闲（Chrome 吃 1GB+）
 
+## 相关仓库
+
+- [new](https://github.com/hujianq1/new) — VPS 一键脚本合集（AnyTLS / OverTLS / NaïveProxy / Mieru / ShadowQUIC / Brook ＋ 文件柜 / 收藏库）
+
 ## License
 
 MIT —— 见 [LICENSE](LICENSE)
